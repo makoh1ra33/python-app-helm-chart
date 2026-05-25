@@ -16,7 +16,7 @@ data:
         def do_GET(self):
             now = datetime.now(JST).strftime("%Y-%m-%d %H:%M:%S %Z")
             msg = os.environ.get("MESSAGE", "")
-            body = f"time:    {now}\nmessage: {msg}\n"
+            body = f"time:    {now}\nmessage: {msg} (chart is changed)\n"
             self.send_response(200)
             self.send_header("Content-Type", "text/plain; charset=utf-8")
             self.end_headers()
